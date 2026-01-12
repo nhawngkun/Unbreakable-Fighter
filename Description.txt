@@ -1,0 +1,76 @@
+🥊 HOW TO PLAY - STREET FIGHTER 🥊
+📖 STORY
+You are a talented boxer, on your way home after training. Unfortunately, you've accidentally wandered into the city's most dangerous street – a place ruled by gangs.
+
+They don't like strangers trespassing on their territory. Now, the entire gang is surrounding you, ready to attack. With your fists and martial arts skills, you must fight to survive and escape this hellish neighborhood!
+
+🎮 CONTROLS
+🕹️ Joystick (Left side of screen)
+Move your character in 4 directions. The further you push the joystick, the faster your character runs.
+
+👊 PUNCH button
+Throw powerful punches. Each punch consumes energy. Punching enemies will deal damage and knock them back.
+
+🛡️ DEFENSE Button 
+Raise your arm to block attacks. While defending, you will take less damage. Note: You cannot move while defending!
+
+
+🔄 RESET Button
+Restore health and energy to the beginning of the level. Enemies will also respawn.
+
+🏠 HOME Button
+Return to the home screen.
+
+👹 TYPES OF ENEMY
+🥋 Melee Fighter
+Characteristics: Melee enemy with fists similar to yours.
+
+Tactics: Will chase and punch you when close. Will be knocked back when attacked.
+
+Countermeasures: Punch from a distance, then dash away to avoid counterattacks. You can destroy surrounding objects to obtain health/mana items.
+
+🔫 Street Shooter
+Characteristics: Wields a gun and fires bullets from a distance. Very dangerous!
+
+Strategy: Maintain a safe distance and fire continuously. If you get close, they will retreat.
+
+Countermeasures: Punch back to counter! Or use the DEFENSE button to block bullets. Dash quickly to approach and take them down.
+
+💣 Grenadier
+Characteristics: Throws grenades in a trajectory, dealing damage in a wide area.
+
+Strategy: Maintain a medium distance, throw grenades anticipating your position.
+
+Countermeasures: Always move! Observe the grenade's trajectory and dash out of the explosion area. Approach quickly to prevent them from throwing.
+
+💡 GAMEPLAY TIPS
+⚔️ Effective Combat:
+Punch enemies into corners to prevent them from escaping.
+Perform continuous punch combos by alternating between both hands (left-right-left-right).
+Use dash to escape encirclement when surrounded by multiple enemies.
+Punch the Shooter's bullets to counterattack - this is a crucial skill!
+
+🛡️ Survival:
+Always pay attention to your energy bar. No energy = no punches!
+Energy regenerates automatically after 2 seconds of inactivity.
+Destroy objects (barrels, boxes) for a chance to receive health/energy recovery items.
+Recovery items (red and yellow) will appear periodically on the map.
+Use the DEFEND button when surrounded, but remember not to move!
+📈 Upgrades:
+After each wave, you'll get to choose one of three random upgrades:
+Increased Damage: Punch harder, take down enemies faster
+Increased Maximum Health: Survive longer, withstand more hits
+Increased Energy: Punch more, less energy recovery time
+Reduced Energy Recovery Time: Recover energy faster
+🎯 Advanced Tactics:
+Prioritize eliminating Shooters first! They are the biggest threat
+With Grenadiers, always move in a zigzag pattern
+Use Melee enemies as "shields" against Shooters' bullets
+Destroy objects to create space, making movement easier
+In critical situations: DEFEND → Wait for energy to regenerate → DANCE → Counterattack
+🏆 OBJECTIVE
+Survive all waves of gang attacks!
+
+Prove you're the unbeatable street fighter!
+
+GOOD LUCK! 💪
